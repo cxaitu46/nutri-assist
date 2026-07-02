@@ -1,6 +1,0 @@
-{
-  "name": "Nutrition Assistant",
-  "description": "A comprehensive nutrition tracking and planning dashboard featuring personalized dietary cycles and custom timeline management.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
